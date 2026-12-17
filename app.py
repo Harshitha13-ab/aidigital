@@ -124,7 +124,7 @@ def build_conveyor():
     add_motor(fig)
     # Moving products are represented by their current virtual positions
     for idx in range(4):
-        x = -2.1 + ((st.session_state.products * 0.055 + idx*1.25) % 4.5)
+        x = -2.1 - ((st.session_state.products * 0.055 + idx*1.25) % 4.5)
         color = ["#f4a340", "#4aa3d8", "#e6c84f", "#d97757"][idx]
         add_box(fig, (x,0.58,0), (0.58,0.62,0.62), color, f"Product {idx+1}")
     # Sensor indicator
